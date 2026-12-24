@@ -6,8 +6,8 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gardendwarf/Gardendwarf/main/assets/contrib-dark.svg?v=1798076036">
-  <img src="https://raw.githubusercontent.com/Gardendwarf/Gardendwarf/main/assets/contrib-light.svg?v=1798076036" width="100%" alt="Contribution activity over the last year, including private client and product work.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gardendwarf/Gardendwarf/main/assets/contrib-dark.svg?v=1798108852">
+  <img src="https://raw.githubusercontent.com/Gardendwarf/Gardendwarf/main/assets/contrib-light.svg?v=1798108852" width="100%" alt="Contribution activity over the last year, including private client and product work.">
 </picture>
 
 <picture>
