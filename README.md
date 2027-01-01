@@ -32,7 +32,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/group-dark.svg">
-  <img src="assets/group-light.svg" width="100%" alt="Group companies: clrPath Consult, AI adoption and IT consulting. clrTech Solutions, custom software and security. aboutAI, AI training.">
+  <img src="assets/group-light.svg" width="100%" alt="Group companies: clrPath Consult, AI adoption and IT consulting. clrTech Solutions, custom software and security.">
 </picture>
 
 **[clrpath.co.za](https://clrpath.co.za)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/wjjb1001001/)** &nbsp;·&nbsp; **[hello@clrpath.co.za](mailto:hello@clrpath.co.za)**
